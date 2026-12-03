@@ -3,11 +3,12 @@
     "Author": "Kaliya",
     "Name": "Phantasmagoria",
     "InternalName": "Phantasmagoria",
-    "AssemblyVersion": "0.1.0.0",
+    "AssemblyVersion": "0.2.0.0",
     "Description": "Hosts dress a house with lights, atmosphere and furnishings, and opted-in guests see it together. This is an early testing build.",
     "Punchline": "Turn a house into a venue: shared light, haze and set dressing.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Liquidize/PhantasmagoriaPlugin",
+    "IconUrl": "https://raw.githubusercontent.com/Liquidize/PhantasmagoriaPlugin/main/icon.png",
     "Tags": [
       "housing",
       "environment",
@@ -17,10 +18,9 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1796337282,
+    "LastUpdate": 1796340655,
     "DownloadLinkInstall": "https://github.com/Liquidize/PhantasmagoriaPlugin/releases/latest/download/Phantasmagoria.zip",
     "DownloadLinkUpdate": "https://github.com/Liquidize/PhantasmagoriaPlugin/releases/latest/download/Phantasmagoria.zip",
-    "DownloadLinkTesting": "https://github.com/Liquidize/PhantasmagoriaPlugin/releases/latest/download/Phantasmagoria.zip",
-    "IconUrl": "https://raw.githubusercontent.com/Liquidize/PhantasmagoriaPlugin/main/icon.png"
+    "DownloadLinkTesting": "https://github.com/Liquidize/PhantasmagoriaPlugin/releases/latest/download/Phantasmagoria.zip"
   }
 ]
