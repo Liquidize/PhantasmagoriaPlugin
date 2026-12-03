@@ -20,6 +20,7 @@
     "LastUpdate": 1796337282,
     "DownloadLinkInstall": "https://github.com/Liquidize/PhantasmagoriaPlugin/releases/latest/download/Phantasmagoria.zip",
     "DownloadLinkUpdate": "https://github.com/Liquidize/PhantasmagoriaPlugin/releases/latest/download/Phantasmagoria.zip",
-    "DownloadLinkTesting": "https://github.com/Liquidize/PhantasmagoriaPlugin/releases/latest/download/Phantasmagoria.zip"
+    "DownloadLinkTesting": "https://github.com/Liquidize/PhantasmagoriaPlugin/releases/latest/download/Phantasmagoria.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Liquidize/PhantasmagoriaPlugin/main/icon.png"
   }
 ]
