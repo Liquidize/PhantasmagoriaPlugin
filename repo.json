@@ -4,7 +4,7 @@
     "Name": "Phantasmagoria",
     "InternalName": "Phantasmagoria",
     "AssemblyVersion": "1.0.0.0",
-    "Description": "Hosts change the lighting, furniture, effects and weather of a house, and guests who choose to join see it together. Needs Penumbra for everything to work: without it, posters, text signs, a group's own models and pictures on furnishings don't show.",
+    "Description": "It's like Moon, but your house gets the glow-up.",
     "Punchline": "It's like Moon, but your house gets the glow-up.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Liquidize/PhantasmagoriaPlugin",
