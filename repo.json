@@ -3,7 +3,7 @@
     "Author": "Kaliya",
     "Name": "Phantasmagoria",
     "InternalName": "Phantasmagoria",
-    "AssemblyVersion": "0.2.1.0",
+    "AssemblyVersion": "0.2.1.1",
     "Description": "Hosts change the lighting, furniture, effects and weather of a house, and guests who choose to join see it together. This is an early testing build.",
     "Punchline": "It's like Moon, but your house gets the glow-up.",
     "ApplicableVersion": "any",
@@ -18,7 +18,7 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1796357392,
+    "LastUpdate": 1796359042,
     "DownloadLinkInstall": "https://github.com/Liquidize/PhantasmagoriaPlugin/releases/latest/download/Phantasmagoria.zip",
     "DownloadLinkUpdate": "https://github.com/Liquidize/PhantasmagoriaPlugin/releases/latest/download/Phantasmagoria.zip",
     "DownloadLinkTesting": "https://github.com/Liquidize/PhantasmagoriaPlugin/releases/latest/download/Phantasmagoria.zip"
